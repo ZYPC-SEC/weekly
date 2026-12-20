@@ -212,7 +212,7 @@ MYCTF{2cf0e658-858f-43e8-a634-4db1653a4380}
 
 打开容器后发现一个注册界面和登录界面，随便注册一个账号登录一下看看
 
-![alt text](image-20261111094534518.png)
+![alt text](photo/image-20261111094534518.png)
 
 发现是一个查询文件的地方，试一下路径穿越，结果发现怎么都到不了flag，换个思路，可能要管理员才能有权限去找flag。想试试提权抓包后发现什么都没有，最后想着应该要注册一个管理员的账号
 
@@ -865,7 +865,7 @@ payload_gamma : GSDIZKTFVTUSWI
 
 `shifts_alpha` = RAINBOW  `payload_beta`  `MYCTF` + `LONGKEYSAREBETTER`   以已知前缀开头，通顺英文，其他的密钥都不是一个英文单词，所以最后就得到了。
 
-![alt text](image-20261111124742969.png)
+![alt text](photo/image-20261111124742969.png)
 
 然后解密得到flag。
 
@@ -889,7 +889,9 @@ MYCTF{longkeysarebetter}
 HTXOA{wmpoz_ajmxz_wzvon_avfz_cdion}
 ```
 
-用随波逐流或者自己算一下偏移量，然后直接解密拿到flag。![alt text](image-20261111121708247.png)
+用随波逐流或者自己算一下偏移量，然后直接解密拿到flag。
+
+![alt text](photo/image-20261111121708247.png)
 
 ### 编码迷宫
 
